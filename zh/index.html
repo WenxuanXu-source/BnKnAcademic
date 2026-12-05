@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenxuan Xu Academic — 徐文軒</title>
-<meta name="description" content="徐文軒的學術頁面：學術履歷與學術自述。">
+<meta name="description" content="徐文軒的學術頁面：導言、學術履歷、學術自述、文章，以及公開的數字人文項目。">
 <meta name="theme-color" content="#f5efe2" data-dynamic>
 <link rel="icon" href="../assets/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon/favicon-32x32.png">
@@ -19,6 +19,7 @@
 })();
 </script>
 <script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/academic.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">跳至正文</a>
@@ -35,6 +36,7 @@
     <nav class="main-nav" aria-label="主要導覽">
       <ul>
         <li><a class="nav-link" href="index.html" aria-current="page">首頁</a></li>
+        <li><a class="nav-link" href="introduction.html">導言</a></li>
         <li><a class="nav-link" href="cv.html">學術履歷</a></li>
         <li><a class="nav-link" href="statement.html">學術自述</a></li>
       </ul>
@@ -62,54 +64,115 @@
   <section class="hero container" aria-labelledby="home-title">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="hero-kicker">個人學術主頁</p>
-        <h1 class="hero-title" id="home-title">徐文軒</h1>
-        <p class="hero-role">早期中國史 · 史學史 · 出土文獻</p>
-        <p class="hero-intro">我目前就讀於北京大學中國史專業碩士，專業方向為早期中國史。研究涵蓋前帝制時代晚期的政治與觀念轉型、早期中國史學史、史料批判及出土文獻。</p>
-        <div class="hero-links">
-          <a href="mailto:wxxu25@stu.pku.edu.cn">電郵</a>
-          <a href="https://orcid.org/0009-0004-0671-2276">ORCID</a>
-          <a href="https://github.com/WenxuanXu-source">GitHub</a>
+        <p class="hero-kicker" data-acad="hero.kicker">個人學術主頁</p>
+        <h1 class="hero-title" id="home-title" data-acad="hero.name">徐文軒</h1>
+        <p class="hero-intro" data-acad="hero.bio">我目前就讀於北京大學中國史專業碩士，專業方向為早期中國史。研究涵蓋前帝制時代晚期的政治與觀念轉型、早期中國史學史、史料批判及出土文獻。在論文與閱讀之外，我也設計並維護一組公開的數字人文工具，用於古代世界的閱讀、製圖與教學。</p>
+
+        <div class="contact-panel" id="contact-panel" aria-label="聯絡資料">
+          <div class="contact-group">
+            <p class="contact-group-label">電郵<span>03</span></p>
+            <div class="contact-row">
+              <a class="contact-main" href="mailto:wxxu25@stu.pku.edu.cn">
+                <span class="contact-value">wxxu25@stu.pku.edu.cn</span>
+                <span class="contact-note">北京大學</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <a class="contact-main" href="mailto:bunkenjo@gmail.com">
+                <span class="contact-value">bunkenjo@gmail.com</span>
+                <span class="contact-note">個人</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <a class="contact-main" href="mailto:xuwenxuan@protonmail.com">
+                <span class="contact-value">xuwenxuan@protonmail.com</span>
+                <span class="contact-note">長信往來</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-group">
+            <p class="contact-group-label">標識<span>02</span></p>
+            <div class="contact-row">
+              <a class="contact-main" href="https://orcid.org/0009-0004-0671-2276" target="_blank" rel="noopener">
+                <span class="contact-label">ORCID</span>
+                <span class="contact-value">0009-0004-0671-2276</span>
+                <span class="contact-note">研究者標識</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <a class="contact-main" href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">WenxuanXu-source</span>
+                <span class="contact-note">程式與發佈</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
       <figure class="hero-plate">
+        <span class="hero-plate-orbit" aria-hidden="true"></span>
         <img src="../assets/images/in-sardis-august-2026.jpg" alt="2026年8月，徐文軒攝於薩迪斯。" width="1179" height="1179">
         <figcaption><span>徐文軒</span><span>薩迪斯 · 2026</span></figcaption>
       </figure>
     </div>
-  </section>
-
-  <section class="home-about container" aria-labelledby="about-title">
-    <div class="home-about-heading">
-      <p class="home-about-kicker">簡介</p>
-      <h2 id="about-title">研究與學術背景</h2>
-    </div>
-    <div class="home-about-copy">
-      <p>加入北京大學前，我於西北大學完成歷史學學士學位，本科畢業論文以兩周之際晉國史事年代為題。研究注重史料批判與文本生成，並結合古文字學、考古學方法，考察早期中國的政治轉型、歷史觀念與文獻形成。</p>
+    <div class="hero-coordinates" aria-hidden="true">
+      <span>WX / 2026</span>
+      <span>39.99° N · 116.31° E</span>
     </div>
   </section>
 
-  <section class="container plaques" aria-label="版塊">
-    <a class="plaque" href="cv.html">
-      <span class="plaque-top">
-        <span class="plaque-index">01</span>
+  <section class="manual-home container" aria-labelledby="intro-title">
+    <div class="manual-home-head">
+      <div>
+        <p class="manual-home-kicker" data-acad="home.introKicker">關於本網站及其他線上項目</p>
+        <h2 class="manual-home-title" id="intro-title" data-acad="home.introTitle">導言</h2>
+      </div>
+      <p class="manual-home-lead" data-acad="home.introLead">這一頁是一間更大工坊的小窗。它把正式記錄——學術履歷與學術自述——和我寫作的地方、以及我親手搭建並維護的四個公開數字人文項目放在一起。完整的說明書會逐一交代每個項目的功能、我的用法，以及使用時需要注意的事。</p>
+    </div>
+
+    <div class="manual-preview" id="manual-preview">
+      <a class="manual-card" href="introduction.html#academic-profile">
+        <span class="manual-card-index">01</span>
+        <span class="manual-card-body">
+          <span class="manual-card-title">學術檔案</span>
+          <span class="manual-card-text">正式記錄：教育背景、研究經歷、語言與技能，以及支撐這份履歷的學術自述。</span>
+          <span class="manual-card-tags"><span>履歷</span><span>自述</span></span>
+        </span>
+        <span class="manual-card-foot"><span>履歷與自述</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
+      </a>
+      <a class="manual-card" href="introduction.html#writing-reading">
+        <span class="manual-card-index">02</span>
+        <span class="manual-card-body">
+          <span class="manual-card-title">寫作與閱讀</span>
+          <span class="manual-card-text">發佈長文與閱讀札記的博客；一座把常讀之書帶在身邊的數字書房。</span>
+          <span class="manual-card-tags"><span>博客</span><span>藏書</span></span>
+        </span>
+        <span class="manual-card-foot"><span>博客與書房</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
+      </a>
+      <a class="manual-card" href="introduction.html#digital-humanities">
+        <span class="manual-card-index">03</span>
+        <span class="manual-card-body">
+          <span class="manual-card-title">數字人文</span>
+          <span class="manual-card-text">四件工具：古語言、歷史地理、漢字，以及年代與年表研究。</span>
+          <span class="manual-card-tags"><span>語言</span><span>地理</span><span>漢字</span><span>工具</span></span>
+        </span>
+        <span class="manual-card-foot"><span>四個項目</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
+      </a>
+    </div>
+
+    <div class="manual-register" id="manual-register" aria-label="項目一覽">
+      <div class="register-row"><span class="register-index">01</span><span class="register-label">智慧宮</span><span class="register-value">70,243 條詞條 · 三種語言</span><span class="register-line" aria-hidden="true"><i style="--fill:78%"></i></span></div>
+      <div class="register-row"><span class="register-index">02</span><span class="register-label">歷史地理</span><span class="register-value">57 幅圖 · 4,495 條地名</span><span class="register-line" aria-hidden="true"><i style="--fill:64%"></i></span></div>
+      <div class="register-row"><span class="register-index">03</span><span class="register-label">漢字</span><span class="register-value">102,999 個字</span><span class="register-line" aria-hidden="true"><i style="--fill:92%"></i></span></div>
+      <div class="register-row"><span class="register-index">04</span><span class="register-label">萬能口袋</span><span class="register-value">14 件工具</span><span class="register-line" aria-hidden="true"><i style="--fill:54%"></i></span></div>
+    </div>
+
+    <a class="manual-cta" href="introduction.html">
+      <span class="manual-cta-copy">
+        <span class="manual-cta-label" data-acad="home.cta">打開完整導言</span>
+        <span class="manual-cta-note" data-acad="home.ctaNote">完整說明書：每個項目的功能、用法與須知。</span>
       </span>
-      <h2>學術履歷</h2>
-      <p>教育背景、學術經歷、語言與研究技能。</p>
-      <span class="plaque-more">閱讀
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
-      </span>
-    </a>
-    <a class="plaque" href="statement.html">
-      <span class="plaque-top">
-        <span class="plaque-index">02</span>
-        <span class="plaque-badge">整理中</span>
-      </span>
-      <h2>學術自述</h2>
-      <p>學術旨趣、研究準備與方向。</p>
-      <span class="plaque-more">閱讀
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
-      </span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
     </a>
   </section>
 </main>
@@ -118,13 +181,20 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <p class="brand-name">徐文軒</p>
-        <p class="footer-note">早期中國史方向的學術履歷與學術自述。</p>
+        <a class="footer-plaque" href="index.html" aria-label="Wenxuan Xu Academic — 首頁">
+          <img class="brand-icon" src="../assets/favicon/apple-touch-icon.png" alt="" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-name">Wenxuan Xu Academic</span>
+            <span class="brand-sub">academic.wenxuanxu.uk</span>
+          </span>
+        </a>
+        <p class="footer-note" data-acad="footer.blurb">學術檔案、部分文章，以及公開的數字人文項目。</p>
       </div>
       <div class="footer-col">
         <h2>欄目</h2>
         <ul>
           <li><a href="index.html">首頁</a></li>
+          <li><a href="introduction.html">導言</a></li>
           <li><a href="cv.html">學術履歷</a></li>
           <li><a href="statement.html">學術自述</a></li>
         </ul>
@@ -132,7 +202,9 @@
       <div class="footer-col">
         <h2>聯絡</h2>
         <ul>
-          <li><a href="mailto:wxxu25@stu.pku.edu.cn">電郵</a></li>
+          <li><a href="mailto:wxxu25@stu.pku.edu.cn">wxxu25@stu.pku.edu.cn</a></li>
+          <li><a href="mailto:bunkenjo@gmail.com">bunkenjo@gmail.com</a></li>
+          <li><a href="mailto:xuwenxuan@protonmail.com">xuwenxuan@protonmail.com</a></li>
           <li><a href="https://orcid.org/0009-0004-0671-2276">ORCID</a></li>
           <li><a href="https://github.com/WenxuanXu-source">GitHub</a></li>
         </ul>
@@ -147,7 +219,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 徐文軒 · Wenxuan Xu Academic</span>
-      <span>學術履歷 · 學術自述</span>
+      <span>導言 · 學術履歷 · 數字人文</span>
     </div>
   </div>
 </footer>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenxuan Xu Academic</title>
-<meta name="description" content="The academic pages of Wenxuan Xu: curriculum vitae and academic statement.">
+<meta name="description" content="The academic pages of Wenxuan Xu: introduction, curriculum vitae, academic statement, writing, and public digital-humanities programmes.">
 <meta name="theme-color" content="#f5efe2" data-dynamic>
 <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
@@ -19,6 +19,7 @@
 })();
 </script>
 <script src="assets/js/site.js" defer></script>
+<script src="assets/js/academic.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -35,6 +36,7 @@
     <nav class="main-nav" aria-label="Primary">
       <ul>
         <li><a class="nav-link" href="index.html" aria-current="page">Front Page</a></li>
+        <li><a class="nav-link" href="introduction.html">Introduction</a></li>
         <li><a class="nav-link" href="cv.html">Curriculum Vitae</a></li>
         <li><a class="nav-link" href="statement.html">Academic Statement</a></li>
       </ul>
@@ -62,54 +64,115 @@
   <section class="hero container" aria-labelledby="home-title">
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="hero-kicker">Personal Academic Page</p>
-        <h1 class="hero-title" id="home-title">Wenxuan Xu</h1>
-        <p class="hero-role">Early China Studies · Historiography · Textual Criticism</p>
-        <p class="hero-intro">I am an M.A. student in Chinese History at Peking University, specialising in Early China Studies. My research focuses on political and conceptual transformation in late pre-imperial China, early Chinese historiography, textual criticism, and excavated materials.</p>
-        <div class="hero-links">
-          <a href="mailto:wxxu25@stu.pku.edu.cn">Email</a>
-          <a href="https://orcid.org/0009-0004-0671-2276">ORCID</a>
-          <a href="https://github.com/WenxuanXu-source">GitHub</a>
+        <p class="hero-kicker" data-acad="hero.kicker">Personal Academic Page</p>
+        <h1 class="hero-title" id="home-title" data-acad="hero.name">Wenxuan Xu</h1>
+        <p class="hero-intro" data-acad="hero.bio">I am an M.A. student in Chinese History at Peking University, specialising in Early China Studies. My research follows political and conceptual transformation in late pre-imperial China, early Chinese historiography, textual criticism, and excavated materials. Alongside this work I build and maintain a family of public digital-humanities instruments for reading, mapping, and teaching the ancient world.</p>
+
+        <div class="contact-panel" id="contact-panel" aria-label="Contact details">
+          <div class="contact-group">
+            <p class="contact-group-label">Email<span>03</span></p>
+            <div class="contact-row">
+              <a class="contact-main" href="mailto:wxxu25@stu.pku.edu.cn">
+                <span class="contact-value">wxxu25@stu.pku.edu.cn</span>
+                <span class="contact-note">Peking University</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <a class="contact-main" href="mailto:bunkenjo@gmail.com">
+                <span class="contact-value">bunkenjo@gmail.com</span>
+                <span class="contact-note">Personal</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <a class="contact-main" href="mailto:xuwenxuan@protonmail.com">
+                <span class="contact-value">xuwenxuan@protonmail.com</span>
+                <span class="contact-note">Long-form correspondence</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-group">
+            <p class="contact-group-label">Identifier<span>02</span></p>
+            <div class="contact-row">
+              <a class="contact-main" href="https://orcid.org/0009-0004-0671-2276" target="_blank" rel="noopener">
+                <span class="contact-label">ORCID</span>
+                <span class="contact-value">0009-0004-0671-2276</span>
+                <span class="contact-note">Researcher identifier</span>
+              </a>
+            </div>
+            <div class="contact-row">
+              <a class="contact-main" href="https://github.com/WenxuanXu-source" target="_blank" rel="noopener">
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">WenxuanXu-source</span>
+                <span class="contact-note">Code and releases</span>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
       <figure class="hero-plate">
+        <span class="hero-plate-orbit" aria-hidden="true"></span>
         <img src="assets/images/in-sardis-august-2026.jpg" alt="Wenxuan Xu in Sardis, August 2026." width="1179" height="1179">
         <figcaption><span>Wenxuan Xu</span><span>Sardis · 2026</span></figcaption>
       </figure>
     </div>
-  </section>
-
-  <section class="home-about container" aria-labelledby="about-title">
-    <div class="home-about-heading">
-      <p class="home-about-kicker">About</p>
-      <h2 id="about-title">Research &amp; Background</h2>
-    </div>
-    <div class="home-about-copy">
-      <p>Before joining Peking University, I completed my B.A. in History at Northwest University. My undergraduate dissertation examined the chronology of the state of Jin during the transition between the Western and Eastern Zhou. I approach these questions through textual criticism and source analysis, drawing also on palaeography and archaeology.</p>
+    <div class="hero-coordinates" aria-hidden="true">
+      <span>WX / 2026</span>
+      <span>39.99° N · 116.31° E</span>
     </div>
   </section>
 
-  <section class="container plaques" aria-label="Sections">
-    <a class="plaque" href="cv.html">
-      <span class="plaque-top">
-        <span class="plaque-index">01</span>
+  <section class="manual-home container" aria-labelledby="intro-title">
+    <div class="manual-home-head">
+      <div>
+        <p class="manual-home-kicker" data-acad="home.introKicker">About This Website and Other Online Programmes</p>
+        <h2 class="manual-home-title" id="intro-title" data-acad="home.introTitle">Introduction</h2>
+      </div>
+      <p class="manual-home-lead" data-acad="home.introLead">This page is a small window onto a larger workshop. It gathers the formal record — curriculum vitae and academic statement — together with the places where I write and the four public digital-humanities programmes I build and maintain. The full manual explains what each programme does, how I use it, and what to keep in mind.</p>
+    </div>
+
+    <div class="manual-preview" id="manual-preview">
+      <a class="manual-card" href="introduction.html#academic-profile">
+        <span class="manual-card-index">01</span>
+        <span class="manual-card-body">
+          <span class="manual-card-title">Academic Profile</span>
+          <span class="manual-card-text">The formal record: education, research experience, languages, skills, and the statement behind them.</span>
+          <span class="manual-card-tags"><span>CV</span><span>Statement</span></span>
+        </span>
+        <span class="manual-card-foot"><span>CV &amp; statement</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
+      </a>
+      <a class="manual-card" href="introduction.html#writing-reading">
+        <span class="manual-card-index">02</span>
+        <span class="manual-card-body">
+          <span class="manual-card-title">Writing &amp; Reading</span>
+          <span class="manual-card-text">A blog for longer essays and reading notes; a digital study for the books that stay close.</span>
+          <span class="manual-card-tags"><span>Blog</span><span>Library</span></span>
+        </span>
+        <span class="manual-card-foot"><span>Blog &amp; Museion</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
+      </a>
+      <a class="manual-card" href="introduction.html#digital-humanities">
+        <span class="manual-card-index">03</span>
+        <span class="manual-card-body">
+          <span class="manual-card-title">Digital Humanities</span>
+          <span class="manual-card-text">Four instruments for ancient languages, historical geography, Chinese characters, and chronological research.</span>
+          <span class="manual-card-tags"><span>Languages</span><span>GIS</span><span>Character</span><span>Tools</span></span>
+        </span>
+        <span class="manual-card-foot"><span>Four programmes</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg></span>
+      </a>
+    </div>
+
+    <div class="manual-register" id="manual-register" aria-label="Programme register">
+      <div class="register-row"><span class="register-index">01</span><span class="register-label">Bayt al-Hikmah</span><span class="register-value">70,243 entries · 3 languages</span><span class="register-line" aria-hidden="true"><i style="--fill:78%"></i></span></div>
+      <div class="register-row"><span class="register-index">02</span><span class="register-label">Historical GIS</span><span class="register-value">57 plates · 4,495 places</span><span class="register-line" aria-hidden="true"><i style="--fill:64%"></i></span></div>
+      <div class="register-row"><span class="register-index">03</span><span class="register-label">Character</span><span class="register-value">102,999 glyphs</span><span class="register-line" aria-hidden="true"><i style="--fill:92%"></i></span></div>
+      <div class="register-row"><span class="register-index">04</span><span class="register-label">Yojigen Poketto</span><span class="register-value">14 tools</span><span class="register-line" aria-hidden="true"><i style="--fill:54%"></i></span></div>
+    </div>
+
+    <a class="manual-cta" href="introduction.html">
+      <span class="manual-cta-copy">
+        <span class="manual-cta-label" data-acad="home.cta">Open the full introduction</span>
+        <span class="manual-cta-note" data-acad="home.ctaNote">The complete manual: what each programme does, how to use it, and what to keep in mind.</span>
       </span>
-      <h2>Curriculum Vitae</h2>
-      <p>Education, research experience, languages, and research skills.</p>
-      <span class="plaque-more">Read
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
-      </span>
-    </a>
-    <a class="plaque" href="statement.html">
-      <span class="plaque-top">
-        <span class="plaque-index">02</span>
-        <span class="plaque-badge">In preparation</span>
-      </span>
-      <h2>Academic Statement</h2>
-      <p>Academic interests, preparation, and direction.</p>
-      <span class="plaque-more">Read
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
-      </span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
     </a>
   </section>
 </main>
@@ -118,13 +181,20 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <p class="brand-name">Wenxuan Xu</p>
-        <p class="footer-note">Curriculum vitae and academic statement of a student of early Chinese history.</p>
+        <a class="footer-plaque" href="index.html" aria-label="Wenxuan Xu Academic — Front Page">
+          <img class="brand-icon" src="assets/favicon/apple-touch-icon.png" alt="" width="40" height="40">
+          <span class="brand-text">
+            <span class="brand-name">Wenxuan Xu Academic</span>
+            <span class="brand-sub">academic.wenxuanxu.uk</span>
+          </span>
+        </a>
+        <p class="footer-note" data-acad="footer.blurb">Academic profile, selected writing, and public digital-humanities programmes.</p>
       </div>
       <div class="footer-col">
         <h2>Sections</h2>
         <ul>
           <li><a href="index.html">Front Page</a></li>
+          <li><a href="introduction.html">Introduction</a></li>
           <li><a href="cv.html">Curriculum Vitae</a></li>
           <li><a href="statement.html">Academic Statement</a></li>
         </ul>
@@ -132,7 +202,9 @@
       <div class="footer-col">
         <h2>Contact</h2>
         <ul>
-          <li><a href="mailto:wxxu25@stu.pku.edu.cn">Email</a></li>
+          <li><a href="mailto:wxxu25@stu.pku.edu.cn">wxxu25@stu.pku.edu.cn</a></li>
+          <li><a href="mailto:bunkenjo@gmail.com">bunkenjo@gmail.com</a></li>
+          <li><a href="mailto:xuwenxuan@protonmail.com">xuwenxuan@protonmail.com</a></li>
           <li><a href="https://orcid.org/0009-0004-0671-2276">ORCID</a></li>
           <li><a href="https://github.com/WenxuanXu-source">GitHub</a></li>
         </ul>
@@ -147,7 +219,7 @@
     </div>
     <div class="footer-bottom">
       <span>© 2026 Wenxuan Xu · Wenxuan Xu Academic</span>
-      <span>Curriculum Vitae · Academic Statement</span>
+      <span>Introduction · Curriculum Vitae · Digital Humanities</span>
     </div>
   </div>
 </footer>

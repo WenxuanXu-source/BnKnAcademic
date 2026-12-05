@@ -1,0 +1,761 @@
+{
+  "v": 1,
+  "updated": "2026-12-06",
+  "hero": {
+    "kicker": {
+      "en": "Personal Academic Page",
+      "zh": "個人學術主頁"
+    },
+    "name": {
+      "en": "Wenxuan Xu",
+      "zh": "徐文軒"
+    },
+    "bio": {
+      "en": "I am an M.A. student in Chinese History at Peking University, specialising in Early China Studies. My research follows political and conceptual transformation in late pre-imperial China, early Chinese historiography, textual criticism, and excavated materials. Alongside this work I build and maintain a family of public digital-humanities instruments for reading, mapping, and teaching the ancient world.",
+      "zh": "我目前就讀於北京大學中國史專業碩士，專業方向為早期中國史。研究涵蓋前帝制時代晚期的政治與觀念轉型、早期中國史學史、史料批判及出土文獻。在論文與閱讀之外，我也設計並維護一組公開的數字人文工具，用於古代世界的閱讀、製圖與教學。"
+    },
+    "plate": {
+      "src": "assets/images/in-sardis-august-2026.jpg",
+      "alt": {
+        "en": "Wenxuan Xu in Sardis, August 2026.",
+        "zh": "2026年8月，徐文軒攝於薩迪斯。"
+      },
+      "caption": {
+        "en": "Sardis · 2026",
+        "zh": "薩迪斯 · 2026"
+      }
+    }
+  },
+  "contacts": [
+    {
+      "id": "pku",
+      "kind": "email",
+      "label": {
+        "en": "Email",
+        "zh": "電郵"
+      },
+      "value": "wxxu25@stu.pku.edu.cn",
+      "href": "mailto:wxxu25@stu.pku.edu.cn",
+      "note": {
+        "en": "Peking University",
+        "zh": "北京大學"
+      }
+    },
+    {
+      "id": "gmail",
+      "kind": "email",
+      "label": {
+        "en": "Email",
+        "zh": "電郵"
+      },
+      "value": "bunkenjo@gmail.com",
+      "href": "mailto:bunkenjo@gmail.com",
+      "note": {
+        "en": "Personal",
+        "zh": "個人"
+      }
+    },
+    {
+      "id": "proton",
+      "kind": "email",
+      "label": {
+        "en": "Email",
+        "zh": "電郵"
+      },
+      "value": "xuwenxuan@protonmail.com",
+      "href": "mailto:xuwenxuan@protonmail.com",
+      "note": {
+        "en": "Long-form correspondence",
+        "zh": "長信往來"
+      }
+    },
+    {
+      "id": "orcid",
+      "kind": "identity",
+      "label": {
+        "en": "ORCID",
+        "zh": "ORCID"
+      },
+      "value": "0009-0004-0671-2276",
+      "href": "https://orcid.org/0009-0004-0671-2276",
+      "note": {
+        "en": "Researcher identifier",
+        "zh": "研究者標識"
+      }
+    },
+    {
+      "id": "github",
+      "kind": "identity",
+      "label": {
+        "en": "GitHub",
+        "zh": "GitHub"
+      },
+      "value": "WenxuanXu-source",
+      "href": "https://github.com/WenxuanXu-source",
+      "note": {
+        "en": "Code and releases",
+        "zh": "程式與發佈"
+      }
+    }
+  ],
+  "home": {
+    "introKicker": {
+      "en": "About This Website and Other Online Programmes",
+      "zh": "關於本網站及其他線上項目"
+    },
+    "introTitle": {
+      "en": "Introduction",
+      "zh": "導言"
+    },
+    "introLead": {
+      "en": "This page is a small window onto a larger workshop. It gathers the formal record — curriculum vitae and academic statement — together with the places where I write and the four public digital-humanities programmes I build and maintain. The full manual explains what each programme does, how I use it, and what to keep in mind.",
+      "zh": "這一頁是一間更大工坊的小窗。它把正式記錄——學術履歷與學術自述——和我寫作的地方、以及我親手搭建並維護的四個公開數字人文項目放在一起。完整的說明書會逐一交代每個項目的功能、我的用法，以及使用時需要注意的事。"
+    },
+    "preview": [
+      {
+        "index": "01",
+        "title": {
+          "en": "Academic Profile",
+          "zh": "學術檔案"
+        },
+        "text": {
+          "en": "The formal record: education, research experience, languages, skills, and the statement behind them.",
+          "zh": "正式記錄：教育背景、研究經歷、語言與技能，以及支撐這份履歷的學術自述。"
+        },
+        "href": "introduction.html#academic-profile",
+        "linkLabel": {
+          "en": "CV & statement",
+          "zh": "履歷與自述"
+        },
+        "tags": {
+          "en": ["CV", "Statement"],
+          "zh": ["履歷", "自述"]
+        }
+      },
+      {
+        "index": "02",
+        "title": {
+          "en": "Writing & Reading",
+          "zh": "寫作與閱讀"
+        },
+        "text": {
+          "en": "A blog for longer essays and reading notes; a digital study for the books that stay close.",
+          "zh": "發佈長文與閱讀札記的博客；一座把常讀之書帶在身邊的數字書房。"
+        },
+        "href": "introduction.html#writing-reading",
+        "linkLabel": {
+          "en": "Blog & Museion",
+          "zh": "博客與書房"
+        },
+        "tags": {
+          "en": ["Blog", "Library"],
+          "zh": ["博客", "藏書"]
+        }
+      },
+      {
+        "index": "03",
+        "title": {
+          "en": "Digital Humanities",
+          "zh": "數字人文"
+        },
+        "text": {
+          "en": "Four instruments for ancient languages, historical geography, Chinese characters, and chronological research.",
+          "zh": "四件工具：古語言、歷史地理、漢字，以及年代與年表研究。"
+        },
+        "href": "introduction.html#digital-humanities",
+        "linkLabel": {
+          "en": "Four programmes",
+          "zh": "四個項目"
+        },
+        "tags": {
+          "en": ["Languages", "GIS", "Character", "Tools"],
+          "zh": ["語言", "地理", "漢字", "工具"]
+        }
+      }
+    ],
+    "register": [
+      {
+        "label": {
+          "en": "Bayt al-Hikmah",
+          "zh": "智慧宮"
+        },
+        "value": {
+          "en": "70,243 entries · 3 languages",
+          "zh": "70,243 條詞條 · 三種語言"
+        }
+      },
+      {
+        "label": {
+          "en": "Historical GIS",
+          "zh": "歷史地理"
+        },
+        "value": {
+          "en": "57 plates · 4,495 places",
+          "zh": "57 幅圖 · 4,495 條地名"
+        }
+      },
+      {
+        "label": {
+          "en": "Character",
+          "zh": "漢字"
+        },
+        "value": {
+          "en": "102,999 glyphs",
+          "zh": "102,999 個字"
+        }
+      },
+      {
+        "label": {
+          "en": "Yojigen Poketto",
+          "zh": "萬能口袋"
+        },
+        "value": {
+          "en": "14 tools",
+          "zh": "14 件工具"
+        }
+      }
+    ],
+    "cta": {
+      "en": "Open the full introduction",
+      "zh": "打開完整導言"
+    },
+    "ctaNote": {
+      "en": "The complete manual: what each programme does, how to use it, and what to keep in mind.",
+      "zh": "完整說明書：每個項目的功能、用法與須知。"
+    }
+  },
+  "introduction": {
+    "kicker": {
+      "en": "A Guide to This Website and Other Online Programmes",
+      "zh": "本網站與其他線上項目指南"
+    },
+    "title": {
+      "en": "Introduction",
+      "zh": "導言"
+    },
+    "lede": {
+      "en": "This is the operating manual for my academic pages and for the public programmes that grew out of my reading. I have written it in the first person because these are working instruments, not products: each one began with a problem I could not solve with the tools I had, and each is still being used, revised, and occasionally put down. What follows is an honest account of what they do, how I use them, and where their limits lie.",
+      "zh": "這是我學術頁面與由此生出的公開項目的使用說明書。我以第一人稱來寫，因為這些都是工作中的器具，而不是產品：每一個都始於一個舊工具解決不了的問題，每一個至今仍在使用、修訂，偶爾也會被放下。以下是我對它們功能、用法與界限的如實交代。"
+    },
+    "meta": {
+      "en": ["Last revised · December 2026", "Reading time · about 12 minutes"],
+      "zh": ["最後修訂 · 2026年12月", "閱讀時間 · 約 12 分鐘"]
+    },
+    "groups": [
+      {
+        "id": "academic-profile",
+        "index": "01",
+        "title": {
+          "en": "Academic Profile",
+          "zh": "學術檔案"
+        },
+        "intro": {
+          "en": "The two documents that make up the formal record. Start here if you need the short version of who I am as a scholar.",
+          "zh": "構成正式記錄的兩份文件。若你只需要一個簡短的學者版本，從這裡開始。"
+        },
+        "items": [
+          {
+            "id": "cv",
+            "kind": {
+              "en": "Dossier",
+              "zh": "檔案"
+            },
+            "title": {
+              "en": "Curriculum Vitae",
+              "zh": "學術履歷"
+            },
+            "meta": {
+              "en": "Education · research experience · languages · skills",
+              "zh": "教育 · 研究經歷 · 語言 · 技能"
+            },
+            "body": {
+              "en": [
+                "The CV is the formal, printable account: what I have studied, with whom, and what I can do. It records my M.A. at Peking University, my B.A. at Northwest University, three research projects, the languages I read, and the technical skills I use in philological work.",
+                "I keep it in English and Traditional Chinese. The two versions are edited separately, so that each can be phrased naturally rather than translated word for word."
+              ],
+              "zh": [
+                "履歷是正式而可打印的記錄：我學過什麼、跟誰學、能做什麼。它記載了我在北京大學的碩士階段、在西北大學的本科階段、三段研究經歷、我能閱讀的語言，以及在文獻工作中使用的技術手段。",
+                "我同時維護英文與繁體中文兩個版本。兩版分開編輯，以便各自以自然的語氣書寫，而不是逐字對譯。"
+              ]
+            },
+            "features": [],
+            "notice": "",
+            "links": [
+              {
+                "label": {
+                  "en": "Open the curriculum vitae",
+                  "zh": "打開學術履歷"
+                },
+                "href": "cv.html"
+              }
+            ],
+            "images": []
+          },
+          {
+            "id": "statement",
+            "kind": {
+              "en": "Dossier",
+              "zh": "檔案"
+            },
+            "title": {
+              "en": "Academic Statement",
+              "zh": "學術自述"
+            },
+            "meta": {
+              "en": "Questions · preparation · direction",
+              "zh": "問題 · 準備 · 方向"
+            },
+            "body": {
+              "en": [
+                "The academic statement is the argument behind the CV: the questions I am trying to answer, the preparation I bring to them, and the direction I want the work to take. It is the place where I try to say plainly why early China, and why these particular problems.",
+                "Parts of it are still marked “in preparation”. I would rather leave a section honest than fill it with prose that has not settled."
+              ],
+              "zh": [
+                "學術自述是履歷背後的論證：我試圖回答的問題、為此所做的準備，以及我希望研究走向的方向。我在這裡盡量平直地說明，為什麼是早期中國，為什麼是這些問題。",
+                "其中部分小節仍標着「整理中」。與其用尚未沉澱的文字填滿，我寧願讓那一節保持誠實的空白。"
+              ]
+            },
+            "features": [],
+            "notice": "",
+            "links": [
+              {
+                "label": {
+                  "en": "Open the academic statement",
+                  "zh": "打開學術自述"
+                },
+                "href": "statement.html"
+              }
+            ],
+            "images": []
+          }
+        ]
+      },
+      {
+        "id": "writing-reading",
+        "index": "02",
+        "title": {
+          "en": "Writing & Reading",
+          "zh": "寫作與閱讀"
+        },
+        "intro": {
+          "en": "Places where I write and keep books. These are not formal publications; they are the workshop around them.",
+          "zh": "我寫作與存書的地方。它們不是正式出版物，而是出版物周圍的那間工坊。"
+        },
+        "items": [
+          {
+            "id": "blog",
+            "kind": {
+              "en": "Writing",
+              "zh": "寫作"
+            },
+            "title": {
+              "en": "Wenxuan Xu's Blog",
+              "zh": "徐文軒的博客"
+            },
+            "meta": {
+              "en": "Long essays · reading notes · RSS",
+              "zh": "長文 · 閱讀札記 · RSS"
+            },
+            "body": {
+              "en": [
+                "The blog is where I publish writing that does not fit the shape of an academic article: reading notes, source criticism, and the occasional essay. It currently holds two long pieces — study notes on Hanshu 95 and a year-end essay for 2025 — with full-text search and RSS.",
+                "I keep it separate from the academic pages because the register is different. The CV records what can be documented; the blog records what I am still thinking through. The main site also carries my research bibliography and a small archive of resources."
+              ],
+              "zh": [
+                "博客用來發表那些不合適放進學術論文框架的文字：閱讀札記、史料批判，以及偶爾的隨筆。目前有兩篇長文——〈漢書卷九五〉研讀整理稿與二〇二五年年終雜談——並附全文檢索與 RSS。",
+                "我把它與學術頁面分開，因為兩者的語氣不同。履歷記錄可以被證明的事；博客記錄我還在思考的事。主站另附研究書目與一小批資源存檔。"
+              ]
+            },
+            "features": [],
+            "notice": "",
+            "links": [
+              {
+                "label": {
+                  "en": "www.wenxuanxu.uk",
+                  "zh": "www.wenxuanxu.uk"
+                },
+                "href": "https://www.wenxuanxu.uk/"
+              },
+              {
+                "label": {
+                  "en": "blog.wenxuanxu.uk",
+                  "zh": "blog.wenxuanxu.uk"
+                },
+                "href": "https://blog.wenxuanxu.uk/"
+              }
+            ],
+            "images": [
+              {
+                "src": "assets/images/blog-home.png",
+                "caption": {
+                  "en": "The blog front page: two long essays, with search, collections, and RSS.",
+                  "zh": "博客首頁：兩篇長文，附檢索、文集與 RSS。"
+                }
+              }
+            ]
+          },
+          {
+            "id": "museion",
+            "kind": {
+              "en": "Reading",
+              "zh": "閱讀"
+            },
+            "title": {
+              "en": "Museion",
+              "zh": "繆斯書房"
+            },
+            "meta": {
+              "en": "A digital study · 876 volumes",
+              "zh": "數字書房 · 876 本書"
+            },
+            "body": {
+              "en": [
+                "Museion is a digital study rather than a catalogue: a 6×6 wall of the books in my room, drawn as a room you can walk into. 876 volumes are recorded, across 36 shelves; 301 have been verified against the physical copies; five small residents keep watch on the shelves.",
+                "It is also a way of keeping the library close when I am away. The underlying catalogue is public as a citable bibliography at library.wenxuanxu.uk, with search, classification, and citation details."
+              ],
+              "zh": [
+                "繆斯書房不是目錄，而是一間數字書房：把我房間裡的書排成 6×6 的書牆，畫成一間可以走進去的屋子。目前已記錄 876 本書、36 個格子，其中 301 本已與紙本核對；還有五位小住客在架上值守。",
+                "它也是我不在家時把書房帶在身邊的方式。其底層目錄以可引用的書目形式公開在 library.wenxuanxu.uk，支持檢索、分類與引用信息。"
+              ]
+            },
+            "features": [],
+            "notice": "",
+            "links": [
+              {
+                "label": {
+                  "en": "Open Museion",
+                  "zh": "走進繆斯書房"
+                },
+                "href": "https://museion.wenxuanxu.uk/"
+              },
+              {
+                "label": {
+                  "en": "The citable library",
+                  "zh": "可引用的書目"
+                },
+                "href": "https://library.wenxuanxu.uk/"
+              }
+            ],
+            "images": [
+              {
+                "src": "assets/images/museion-home.png",
+                "caption": {
+                  "en": "Museion: the 6×6 book wall, with the shelf residents below.",
+                  "zh": "繆斯書房：6×6 書牆，以及架上的小住客。"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "digital-humanities",
+        "index": "03",
+        "title": {
+          "en": "Digital Humanities Programmes",
+          "zh": "數字人文項目"
+        },
+        "intro": {
+          "en": "Four public programmes, built and maintained by me. Each began from a problem in my own reading or teaching, and each is still in use. The sections below describe what they do, how I use them, and what to keep in mind.",
+          "zh": "四個由我搭建並維護的公開項目。每一個都始於我自己閱讀或教學中的一個問題，至今仍在使用。以下逐項說明它們的功能、我的用法，以及使用時需要注意的事。"
+        },
+        "items": [
+          {
+            "id": "languages",
+            "kind": {
+              "en": "Programme",
+              "zh": "項目"
+            },
+            "title": {
+              "en": "Bayt al-Hikmah · Ancient Languages",
+              "zh": "智慧宮 · 古語言學習平台"
+            },
+            "meta": {
+              "en": "Greek · Latin · Akkadian · web edition and Android app",
+              "zh": "古希臘語 · 拉丁語 · 阿卡德語 · 網頁版與 Android 應用"
+            },
+            "body": {
+              "en": [
+                "Bayt al-Hikmah — the House of Wisdom — is the programme I would show first to anyone who wants to know what I actually do with a computer. It is a working library for three ancient languages I read and study: Ancient Greek, Latin, and Akkadian. The web edition gathers 70,243 dictionary entries, seven annotated texts, and fifty-four chapters of grammar in one reading environment.",
+                "The lexicon is not a flat word list. Each entry keeps its part of speech, principal forms, senses, and links back to the passages where the word occurs. In the reading view you can open a text, select any word, and pull its lemma, morphology, and dictionary article into the margin without losing the line you are on. Greek and Latin texts carry running vocabulary; Akkadian entries follow the sign-by-sign transliteration conventions of their sources.",
+                "The mobile app was the original form of the project: an Android reader for the same data, designed for trains, queues, and the twenty minutes before sleep. It keeps learning records locally, so a session on the phone can be carried back to the desk."
+              ],
+              "zh": [
+                "智慧宮（Bayt al-Hikmah）是我最願意拿給別人看的項目，因為它最能說明我究竟用計算機做什麼。它是我閱讀與研習三種古語言的工作圖書館：古希臘語、拉丁語與阿卡德語。網頁版把 70,243 條詞典條目、七部標註文本與五十四章語法收在同一個閱讀環境裡。",
+                "詞典不是一張扁平的詞表。每個條目保留詞性、主要形式、義項，並鏈回詞語出現的段落。在閱讀界面裡，你可以打開一部文本，選中任何一個詞，把它的詞元、形態與詞典條目拉到邊欄，而不必離開正在讀的那一行。希臘語與拉丁語文本附有隨文詞彙；阿卡德語條目則依其來源的逐符轉寫慣例。",
+                "手機應用是這個項目最早的形式：一個讀取同一批數據的 Android 閱讀器，為火車、排隊與睡前二十分鐘而設計。它把學習記錄保存在本地，因此在手機上讀過的部分可以帶回書桌。"
+              ]
+            },
+            "features": {
+              "en": [
+                "70,243 dictionary entries · Greek 34,108 / Latin 33,139 / Akkadian 2,996",
+                "Seven texts, including the Code of Hammurabi (206 pages)",
+                "Fifty-four grammar chapters, with morphology tables and parsed forms",
+                "Reading view with margin glosses, running vocabulary, and saved words",
+                "Android companion app plus a fully static web edition"
+              ],
+              "zh": [
+                "70,243 條詞典條目 · 古希臘語 34,108／拉丁語 33,139／阿卡德語 2,996",
+                "七部文本，包括《漢謨拉比法典》（206 頁）",
+                "五十四章語法，附形態表與解析形式",
+                "閱讀界面：邊欄註釋、隨文詞彙與生詞收藏",
+                "Android 伴侶應用，以及完全靜態的網頁版"
+              ]
+            },
+            "notice": {
+              "en": "These are a scholar's working lexica, not critical editions. Headwords are normalised for reading, and the Akkadian entries follow the conventions of the reference works from which they were digitised. For citation, check the printed original. The web edition is the canonical, faster-moving version; the APK is distributed directly from the repository, so Android will ask you to allow installation from an unknown source.",
+              "zh": "這些是學者工作用的詞典，不是校勘本。詞元為閱讀而作了規範化處理，阿卡德語條目依其數字化來源的工具書慣例。引用時請核對紙本原書。網頁版是正式且更新較快的版本；APK 直接從代碼倉庫發佈，因此 Android 會詢問是否允許安裝未知來源的應用。"
+            },
+            "links": [
+              {
+                "label": {
+                  "en": "Web edition",
+                  "zh": "網頁版"
+                },
+                "href": "https://languages.wenxuanxu.uk/"
+              },
+              {
+                "label": {
+                  "en": "Android APK · V2.3",
+                  "zh": "Android APK · V2.3"
+                },
+                "href": "https://github.com/WenxuanXu-source/Bayt-al-Hikmah/raw/main/Bayt-al-Hikmah-V2.3.apk"
+              },
+              {
+                "label": {
+                  "en": "Archive · source ZIP",
+                  "zh": "Archive · 源碼 ZIP"
+                },
+                "href": "https://github.com/WenxuanXu-source/Bayt-al-Hikmah/archive/refs/heads/main.zip"
+              },
+              {
+                "label": {
+                  "en": "GitHub repository",
+                  "zh": "GitHub 倉庫"
+                },
+                "href": "https://github.com/WenxuanXu-source/Bayt-al-Hikmah"
+              }
+            ],
+            "images": [
+              {
+                "src": "assets/images/languages-home.png",
+                "caption": {
+                  "en": "The web edition: a reading library for Greek, Latin, and Akkadian.",
+                  "zh": "網頁版：古希臘語、拉丁語與阿卡德語的閱讀圖書館。"
+                }
+              },
+              {
+                "src": "assets/images/languages-lexicon.png",
+                "caption": {
+                  "en": "The platform workspace: reading, vocabulary, morphology, grammar, practice, and a portable learning record.",
+                  "zh": "平台工作區：閱讀、詞彙、形態、語法、練習，以及可攜帶的學習記錄。"
+                }
+              }
+            ]
+          },
+          {
+            "id": "gis",
+            "kind": {
+              "en": "Programme",
+              "zh": "項目"
+            },
+            "title": {
+              "en": "Historical GIS",
+              "zh": "歷史地理工作台"
+            },
+            "meta": {
+              "en": "Tan atlas · place names · CHGIS · drawing and export",
+              "zh": "譚其驤圖集 · 地名庫 · CHGIS · 繪製與導出"
+            },
+            "body": {
+              "en": [
+                "The GIS desk began as a private notebook for a problem I kept running into: arguments about historical space are easy to state and hard to check. I wanted one place where a calibrated historical atlas, a place-name gazetteer, and my own sketches could sit on the same coordinate system.",
+                "It now holds 57 plates from Tan Qixiang's Historical Atlas of China, each calibrated plate by plate against the graticule printed on the map, together with 4,495 pre-Qin and Han place-name entries, five periods of hydrography, CHGIS V6 administrative layers, and the CCTS tiles from Academia Sinica. You can open a project, stack an atlas sheet over a satellite or terrain base, search a place, draw points, lines, and polygons, and export the result.",
+                "The workspace is deliberately plain: a project list on the left, the map in the centre, a small feature editor. It is meant to be legible in a seminar room and durable enough to reopen a year later."
+              ],
+              "zh": [
+                "歷史地理工作台最初是一本私人筆記，為了解決一個反覆遇到的問題：關於歷史空間的論斷容易說出，卻難以核對。我想要一個地方，讓校正過的歷史地圖、地名庫與我自己的草圖能夠落在同一個坐標系上。",
+                "如今它收有譚其驤《中國歷史地圖集》的 57 幅圖幅，逐幅依圖上經緯網校正；另有 4,495 條先秦兩漢地名、五個時代的水系、CHGIS V6 政區圖層，以及中研院的 CCTS 圖磚。你可以打開一個專案，把圖集覆在衛星或地形底圖上，檢索地名，繪製點、線、面，然後導出結果。",
+                "工作台的界面刻意保持樸素：左邊是專案列表，中間是地圖，右邊是一個小小的圖徵編輯器。它要能在研討室裡看得清楚，也要能在一年之後重新打開而不致陌生。"
+              ]
+            },
+            "features": {
+              "en": [
+                "57 calibrated plates, Eastern Han and earlier",
+                "4,495 place names across pre-Qin and Han periods",
+                "CHGIS V6 commanderies and counties; CCTS period tiles",
+                "Point, line, and polygon editing; project files; GeoJSON / KML / GPX export",
+                "Layers can be stacked, reordered, and faded over a modern base map"
+              ],
+              "zh": [
+                "57 幅校正圖幅，止於東漢及以前",
+                "4,495 條先秦兩漢地名",
+                "CHGIS V6 郡縣圖層；中研院 CCTS 分代圖磚",
+                "點、線、面繪製；專案檔；GeoJSON／KML／GPX 導出",
+                "圖層可疊加、排序，並以透明度覆在現代底圖上"
+              ]
+            },
+            "notice": {
+              "en": "The atlas plates are for research and teaching; cite Tan Qixiang's printed atlas, not this digitisation. Base maps and period tiles depend on external services, and calibration is good to the printed graticule rather than survey accuracy. Projects live in the browser and, when GitHub is connected, in the repository; export a .gisproj file before clearing site data.",
+              "zh": "圖集圖幅供研究與教學使用；引用時請引譚其驤紙本《中國歷史地圖集》，而不是這份數字化副本。底圖與分代圖磚依賴外部服務；校正精度以圖上經緯網為準，不是測量精度。專案保存在瀏覽器中，連接 GitHub 後也會寫入倉庫；清除網站數據前請先導出 .gisproj 檔。"
+            },
+            "links": [
+              {
+                "label": {
+                  "en": "Open the GIS desk",
+                  "zh": "打開歷史地理工作台"
+                },
+                "href": "https://gis.wenxuanxu.uk/"
+              }
+            ],
+            "images": [
+              {
+                "src": "assets/images/gis-atlas.png",
+                "caption": {
+                  "en": "A calibrated Warring States plate from the Tan atlas laid over satellite imagery, with the project and layer panel at left.",
+                  "zh": "譚其驤圖集中的戰國圖幅經校正後覆於衛星影像上，左側為專案與圖層面板。"
+                }
+              }
+            ]
+          },
+          {
+            "id": "character",
+            "kind": {
+              "en": "Programme",
+              "zh": "項目"
+            },
+            "title": {
+              "en": "Character · Hanzi Database and Type Studio",
+              "zh": "漢字資料庫與造字工作台"
+            },
+            "meta": {
+              "en": "102,999 glyphs · IDS search · drawing and export",
+              "zh": "102,999 個字 · IDS 檢索 · 造字與導出"
+            },
+            "body": {
+              "en": [
+                "Character is my answer to a very concrete annoyance: I could never find one place that let me look up a character, see how it is built, compare its variants, and then actually draw it. The database covers all 102,999 CJK characters in Unicode 18.0; 88,475 have an IDS decomposition and 16,140 have recorded variants.",
+                "The lookup side works by character, code point, IDS, component, radical, or stroke count. Each entry brings together the Shuowen gloss, a small archive of glosses and commentaries, and the glyph's evolution where the evidence exists. The studio side is a drawing desk: assemble a character from components, edit stroke by stroke or with wire curves, write by hand, switch among five typefaces, and export PNG or SVG.",
+                "I use it for teaching palaeography, for testing a decomposition before writing about it, and for making clean diagrams for handouts. The 52,760 glyph SVGs and the worddata shards are generated offline and shipped as static files; there is no build step and no server."
+              ],
+              "zh": [
+                "漢字工作台是為了一個非常具體的煩惱而做的：我始終找不到一個地方，可以同時查字、看它的結構、比較異體，然後真的把它畫出來。資料庫覆蓋 Unicode 18.0 的全部 102,999 個 CJK 漢字；其中 88,475 個有 IDS 分解，16,140 個有異體記錄。",
+                "檢索端可以按字、碼位、IDS、部件、部首或筆畫數查找。每個字條匯集《說文》釋義、一批訓詁與注疏材料，以及在證據允許範圍內的字形演變。造字端則是一張繪圖桌：用部件拼字，逐筆或拉游絲修改，手寫輸入，切換五種字體，最後導出 PNG 或 SVG。",
+                "我用它教古文字學，也用它在動筆論述某個結構之前先做分解試驗，還用它為講義製作乾淨的圖。52,760 個字形 SVG 與 worddata 分片都在線下生成，作為靜態文件發佈；沒有構建步驟，也沒有伺服器。"
+              ]
+            },
+            "features": {
+              "en": [
+                "102,999 CJK characters; 88,475 IDS decompositions; 16,140 variants",
+                "Search by character, code point, IDS, component, radical, or stroke count",
+                "Shuowen, glosses from twenty-two sources, and glyph evolution",
+                "Studio: component assembly, stroke and wire editing, handwriting, five typefaces",
+                "PNG and SVG export; entirely client-side, no build step"
+              ],
+              "zh": [
+                "102,999 個 CJK 漢字；88,475 個 IDS 分解；16,140 個異體",
+                "按字、碼位、IDS、部件、部首或筆畫數檢索",
+                "《說文》、二十二個來源的訓詁，以及字形演變",
+                "造字：部件拼合、逐筆與游絲編輯、手寫、五種字體",
+                "PNG 與 SVG 導出；完全在瀏覽器端運行，無構建步驟"
+              ]
+            },
+            "notice": {
+              "en": "IDS decompositions are analytical tools, not claims about the only correct structure. Glosses are excerpts from historical sources and should be cited from the original. Handwriting recognition depends on the device and works best with a stylus. The database is a working corpus, not a palaeographic edition.",
+              "zh": "IDS 分解是分析工具，不是關於唯一正確結構的斷言。訓詁材料是歷史文獻的摘錄，引用時請回到原書。手寫識別取決於設備，使用觸控筆效果最好。這個資料庫是工作語料，不是古文字校勘本。"
+            },
+            "links": [
+              {
+                "label": {
+                  "en": "Open Character",
+                  "zh": "打開漢字工作台"
+                },
+                "href": "https://character.wenxuanxu.uk/"
+              }
+            ],
+            "images": [
+              {
+                "src": "assets/images/character-studio.png",
+                "caption": {
+                  "en": "The type studio: assemble components on the left, preview the finished glyph on the right.",
+                  "zh": "造字工作台：左側拼合部件，右側即時預覽成字。"
+                }
+              }
+            ]
+          },
+          {
+            "id": "yojigen",
+            "kind": {
+              "en": "Programme",
+              "zh": "項目"
+            },
+            "title": {
+              "en": "Yojigen Poketto · The Four-Dimensional Pocket",
+              "zh": "萬能口袋 · 四次元口袋"
+            },
+            "meta": {
+              "en": "Fourteen tools · indexes · calendars · utilities",
+              "zh": "十四件工具 · 索引 · 年表 · 小器具"
+            },
+            "body": {
+              "en": [
+                "Yojigen Poketto — the four-dimensional pocket — is the drawer where I keep the small instruments that do not deserve a site of their own. There are fourteen at present: Chinese conversion, a person index, a historical gazetteer, calendars and chronologies, a calculator, exchange rates, a Markdown editor, PDF merge, word count, and a few others.",
+                "The parts closest to my research are the person index (1,186 persons with disambiguated names and citations), the gazetteer (2,388 places, 12,139 quotations), and the chronological set: the Zizhi Tongjian, the three Shiji tables, the Samguk Sagi, a Buddhist–Islamic–Japanese–Vietnamese era concordance, the Chunqiu with its three commentaries, and the Yin calendar with its campaign day-table.",
+                "Everything is client-side. Large datasets are fetched only when you open the relevant tool, so the pocket stays light until you reach for something."
+              ],
+              "zh": [
+                "萬能口袋（Yojigen Poketto）是一隻抽屜，專門收那些不值得單獨開一個網站的小器具。目前有十四件：中文轉換、人物索引、歷史地名庫、日曆與年表、計算機、匯率、Markdown 編輯器、PDF 合併、字數統計，以及其他幾件。",
+                "與我的研究最接近的是人物索引（1,186 人，異稱已作區分並附出處）、歷史地名庫（2,388 處，12,139 條引文），以及一組年表：資治通鑑、史記三表、三國史記、佛曆／回曆／日本與越南年號對照、附三傳的春秋經傳，還有殷曆譜及其征伐日譜。",
+                "所有運算都在瀏覽器端完成。大型數據只在你打開相應工具時才載入，因此口袋在伸手之前始終是輕的。"
+              ]
+            },
+            "features": {
+              "en": [
+                "Fourteen tools in one static app",
+                "Person index: 1,186 people, with disambiguated names and citations",
+                "Gazetteer: 2,388 places, 12,139 quotations",
+                "Calendars: Zizhi Tongjian, Shiji tables, Samguk Sagi, era concordance, Chunqiu, Yin campaign table",
+                "Utilities: conversion, calculator, exchange rates, Markdown, PDF merge, word count"
+              ],
+              "zh": [
+                "十四件工具收於一個靜態應用",
+                "人物索引：1,186 人，異稱區分並附出處",
+                "歷史地名庫：2,388 處，12,139 條引文",
+                "年表：資治通鑑、史記三表、三國史記、紀元對照、春秋經傳、殷曆征伐日譜",
+                "小器具：中文轉換、計算機、匯率、Markdown、PDF 合併、字數統計"
+              ]
+            },
+            "notice": {
+              "en": "The chronological tools are research aids, not final authority on disputed dates. Conversion between calendars can differ by one day depending on the convention used; where a source is uncertain, the tool says so. PDF merging happens locally in the browser.",
+              "zh": "年表工具是研究輔助，不是爭議年代的最終裁決。不同曆法之間的換算可能因採用的慣例而相差一日；來源不確定時，工具會如實標出。PDF 合併在瀏覽器本地完成。"
+            },
+            "links": [
+              {
+                "label": {
+                  "en": "Open Yojigen Poketto",
+                  "zh": "打開萬能口袋"
+                },
+                "href": "https://tools.wenxuanxu.uk/"
+              }
+            ],
+            "images": [
+              {
+                "src": "assets/images/yojigen-home.png",
+                "caption": {
+                  "en": "The pocket's front page: a small cabinet of useful things, opened without an account.",
+                  "zh": "口袋首頁：一櫃順手的小工具，不必登入即可打開。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "blurb": {
+      "en": "Academic profile, selected writing, and public digital-humanities programmes.",
+      "zh": "學術檔案、部分文章，以及公開的數字人文項目。"
+    }
+  }
+}

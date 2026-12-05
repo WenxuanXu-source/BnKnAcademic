@@ -24,8 +24,8 @@ jobs:
       - name: Assemble the static site
         run: |
           mkdir -p _site
-          cp index.html cv.html statement.html _site/
-          cp -r assets zh _site/
+          cp index.html introduction.html cv.html statement.html _site/
+          cp -r assets content zh _site/
           touch _site/.nojekyll
           find _site -maxdepth 2 -type f | head -40
 
