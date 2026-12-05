@@ -278,6 +278,16 @@
     document.querySelectorAll('.manual-entry').forEach((entry) => observer.observe(entry));
   }
 
+  function renderFooterContacts(data) {
+    const host = document.querySelector('[data-acad-contacts]');
+    if (!host || !Array.isArray(data.contacts)) return;
+    host.innerHTML = data.contacts.map((item) => {
+      const label = item.kind === 'email' ? item.value : item.label[lang];
+      const external = /^https?:/i.test(item.href) ? ' target="_blank" rel="noopener"' : '';
+      return `<li><a href="${esc(item.href)}"${external}>${esc(label)}</a></li>`;
+    }).join('');
+  }
+
   function hydrateChrome(data) {
     const hero = data.hero || {};
     text(document.querySelector('[data-acad="hero.kicker"]'), hero.kicker && hero.kicker[lang]);
@@ -312,6 +322,7 @@
     html.classList.add('has-data');
     hydrateChrome(data);
     renderContacts(data);
+    renderFooterContacts(data);
     renderHome(data);
     renderIntroduction(data);
   }
