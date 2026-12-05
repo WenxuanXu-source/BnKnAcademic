@@ -2006,6 +2006,15 @@ main > * { animation: rise .55s var(--ease) both; }
   .prose h3 { font-size: 1.2em; }
 }
 
+@media (width <= 560px) {
+  .main-nav { overflow-x: visible; }
+  .main-nav ul {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: .5rem 1.5rem;
+  }
+}
+
 @media (width <= 460px) {
   .brand { gap: .45rem; }
   .brand-icon { width: 1.75rem; height: 1.75rem; }
