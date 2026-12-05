@@ -5,7 +5,7 @@
   --font-latin: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
   --font-cjk-tc: "Songti TC", "Songti SC", "Source Han Serif TC", "Noto Serif TC", "Noto Serif CJK TC", STSong, serif;
   --font-cjk-kai: "Kaiti SC", "STKaiti", "KaiTi", "Kaiti TC", serif;
-  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "Songti TC", "Source Han Serif TC", "Noto Serif TC", "Noto Serif CJK TC", STSong, monospace;
   --font-body: var(--font-latin);
   --measure: 46rem;
   --header-offset: 5.5rem;
@@ -90,6 +90,15 @@ html[lang="zh-Hant"] select,
 html[lang="zh-Hant"] textarea {
   font-family: var(--font-cjk-tc);
   line-height: 1.9;
+}
+
+html[lang="zh-Hant"] h1,
+html[lang="zh-Hant"] h2,
+html[lang="zh-Hant"] h3,
+html[lang="zh-Hant"] h4,
+html[lang="zh-Hant"] .hero-title,
+html[lang="zh-Hant"] .manual-card-title {
+  font-family: var(--font-cjk-kai);
 }
 
 body::before,
@@ -378,7 +387,7 @@ main { display: block; position: relative; }
 
 .page-title {
   margin: 1.25rem 0 1rem;
-  font-size: clamp(2.7rem, 6.5vw, 4.8rem);
+  font-size: clamp(2.2rem, 5.2vw, 3.9rem);
   font-weight: 500;
   letter-spacing: -0.025em;
 }
@@ -429,7 +438,7 @@ html[lang="zh-Hant"] .page-intro { line-height: 1.95; }
 
 .hero-title {
   margin: .9rem 0 .55rem;
-  font-size: clamp(2.9rem, 7vw, 5rem);
+  font-size: clamp(2.4rem, 5.8vw, 4rem);
   font-weight: 500;
   line-height: 1.04;
   letter-spacing: -0.03em;
@@ -536,7 +545,7 @@ html[lang="zh-Hant"] .home-about-kicker { letter-spacing: .18em; }
 .home-about-heading h2 {
   max-width: 12ch;
   margin: 0;
-  font-size: clamp(1.55rem, 3vw, 2.15rem);
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
   font-weight: 500;
   line-height: 1.25;
 }
@@ -626,7 +635,7 @@ html[lang="zh-Hant"] .home-about-copy p { line-height: 2.05; }
 
 .plaque h2 {
   margin-top: .2rem;
-  font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
   font-weight: 500;
 }
 
@@ -909,9 +918,8 @@ html[lang="zh-Hant"] .plaque h2 { letter-spacing: .05em; }
 
 .manual-home-head {
   display: grid;
-  grid-template-columns: minmax(0, .85fr) minmax(0, 1.1fr);
-  align-items: end;
-  gap: clamp(2rem, 6vw, 5rem);
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.4rem;
   margin-bottom: clamp(2rem, 4vw, 3rem);
 }
 
@@ -928,23 +936,13 @@ html[lang="zh-Hant"] .plaque h2 { letter-spacing: .05em; }
 
 .manual-home-title {
   margin: 0;
-  font-size: clamp(2.7rem, 6vw, 4.6rem);
+  font-size: clamp(2.2rem, 4.6vw, 3.5rem);
   font-weight: 500;
   line-height: 1;
   letter-spacing: -.035em;
 }
 
 html[lang="zh-Hant"] .manual-home-title { letter-spacing: .04em; }
-
-.manual-home-lead {
-  max-width: 38em;
-  margin: 0;
-  color: var(--muted);
-  font-size: clamp(1rem, 1.35vw, 1.1rem);
-  line-height: 1.82;
-}
-
-html[lang="zh-Hant"] .manual-home-lead { line-height: 2.02; }
 
 .manual-preview {
   display: grid;
@@ -958,13 +956,12 @@ html[lang="zh-Hant"] .manual-home-lead { line-height: 2.02; }
   display: flex;
   flex-direction: column;
   gap: 1.4rem;
-  min-height: 16rem;
+  min-height: 14rem;
   padding: 1.4rem 1.4rem 1.2rem;
   border-right: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   background: color-mix(in srgb, var(--bg-2) 34%, transparent);
   color: inherit;
-  text-decoration: none;
   overflow: hidden;
   transition: background .3s var(--ease), border-color .3s var(--ease), transform .3s var(--ease);
 }
@@ -1003,59 +1000,63 @@ html[lang="zh-Hant"] .manual-home-lead { line-height: 2.02; }
 
 .manual-card-title {
   color: var(--text-strong);
-  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  font-size: clamp(1.12rem, 1.7vw, 1.32rem);
   font-weight: 500;
   line-height: 1.25;
+  text-decoration: none;
+  transition: color .2s var(--ease);
 }
+
+.manual-card-title:hover { color: var(--accent-2); }
 
 html[lang="zh-Hant"] .manual-card-title { letter-spacing: .04em; }
 
-.manual-card-text {
-  color: var(--muted);
-  font-size: .88rem;
-  line-height: 1.68;
+.manual-card-links {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-html[lang="zh-Hant"] .manual-card-text { line-height: 1.9; }
+.manual-card-links a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 12px;
+  align-items: baseline;
+  gap: .7rem;
+  padding: .52rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--text);
+  text-decoration: none;
+  transition: color .2s var(--ease);
+}
 
-.manual-card-tags { display: flex; flex-wrap: wrap; gap: .3rem; }
+.manual-card-links a:hover { color: var(--accent-2); }
 
-.manual-card-tags span {
-  padding: .1rem .4rem;
-  border: 1px solid var(--line);
+.manual-card-link-label { font-size: .9rem; line-height: 1.5; }
+
+.manual-card-link-note {
   color: var(--faint);
   font-family: var(--font-mono);
   font-size: .52rem;
-  letter-spacing: .1em;
-  text-transform: uppercase;
+  letter-spacing: .04em;
+  text-align: right;
+  white-space: nowrap;
 }
 
-.manual-card-foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: auto;
-  padding-top: .8rem;
-  border-top: 1px solid var(--line);
-  color: var(--faint);
-  font-family: var(--font-mono);
-  font-size: .56rem;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-}
+html[lang="zh-Hant"] .manual-card-link-note { letter-spacing: 0; }
 
-.manual-card-foot svg {
-  width: 14px;
-  height: 14px;
+.manual-card-links svg {
+  width: 12px;
+  height: 12px;
   fill: none;
   stroke: currentcolor;
   stroke-width: 1.5px;
-  transition: transform .25s var(--ease);
+  align-self: center;
+  transition: transform .2s var(--ease);
 }
 
-.manual-card:hover .manual-card-foot { color: var(--accent-2); }
-.manual-card:hover .manual-card-foot svg { transform: translateX(3px); }
+.manual-card-links a:hover svg { transform: translate(2px, -2px); }
 
 .manual-register {
   display: grid;
@@ -1163,9 +1164,11 @@ html[lang="zh-Hant"] .manual-card-text { line-height: 1.9; }
 
 .manual-page-title {
   max-width: 14ch;
-  font-size: clamp(3rem, 7vw, 5.8rem);
+  font-size: clamp(2.4rem, 5.2vw, 4rem);
   margin-bottom: 1.15rem;
 }
+
+html[lang="zh-Hant"] .manual-page-title { max-width: 12em; }
 
 .manual-page-title::after {
   content: "";
@@ -1175,16 +1178,6 @@ html[lang="zh-Hant"] .manual-card-text { line-height: 1.9; }
   margin-top: 1.2rem;
   background: linear-gradient(90deg, var(--accent), transparent);
 }
-
-.manual-page-lede {
-  max-width: 45em;
-  margin: 0;
-  color: var(--muted);
-  font-size: clamp(1rem, 1.45vw, 1.15rem);
-  line-height: 1.86;
-}
-
-html[lang="zh-Hant"] .manual-page-lede { line-height: 2.05; }
 
 .manual-page-meta {
   display: flex;
@@ -1304,7 +1297,7 @@ html[lang="zh-Hant"] .manual-page-lede { line-height: 2.05; }
 .manual-group-index {
   color: transparent;
   font-family: var(--font-mono);
-  font-size: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
   font-weight: 500;
   line-height: 1;
   letter-spacing: -.05em;
@@ -1312,22 +1305,63 @@ html[lang="zh-Hant"] .manual-page-lede { line-height: 2.05; }
 }
 
 .manual-group-head h2 {
-  margin: 0 0 .65rem;
-  font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+  margin: 0;
+  font-size: clamp(1.5rem, 2.8vw, 2.05rem);
   font-weight: 500;
 }
 
 html[lang="zh-Hant"] .manual-group-head h2 { letter-spacing: .04em; }
 
-.manual-group-head p {
-  max-width: 42em;
+.manual-page-links {
   margin: 0;
-  color: var(--muted);
-  font-size: .98rem;
-  line-height: 1.8;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
 }
 
-html[lang="zh-Hant"] .manual-group-head p { line-height: 2; }
+.manual-page-links li { border-bottom: 1px solid var(--line); }
+
+.manual-page-links a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 16px;
+  align-items: baseline;
+  gap: 1.2rem;
+  padding: .95rem 0;
+  color: var(--text);
+  text-decoration: none;
+  transition: color .2s var(--ease);
+}
+
+.manual-page-links a:hover { color: var(--accent-2); }
+
+.manual-page-link-name {
+  color: var(--text-strong);
+  font-size: clamp(1rem, 1.6vw, 1.14rem);
+  line-height: 1.45;
+}
+
+.manual-page-link-note {
+  color: var(--faint);
+  font-family: var(--font-mono);
+  font-size: .58rem;
+  letter-spacing: .04em;
+  text-align: right;
+  white-space: nowrap;
+}
+
+html[lang="zh-Hant"] .manual-page-link-note { letter-spacing: 0; }
+
+.manual-page-links svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.5px;
+  align-self: center;
+  transition: transform .2s var(--ease);
+}
+
+.manual-page-links a:hover svg { transform: translate(2px, -2px); }
 
 .manual-entry {
   padding: clamp(1.6rem, 3vw, 2.4rem) 0 clamp(2rem, 4vw, 3rem);
@@ -1652,7 +1686,7 @@ html[lang="zh-Hant"] .manual-notice p { line-height: 1.95; }
 }
 
 .cv-section-title h2 {
-  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 500;
 }
 
@@ -1723,7 +1757,7 @@ html[lang="zh-Hant"] .cv-section-title h2 { letter-spacing: .05em; }
 }
 
 .statement-head h2 {
-  font-size: clamp(1.5rem, 2.6vw, 1.9rem);
+  font-size: clamp(1.3rem, 2.2vw, 1.6rem);
   font-weight: 500;
 }
 
@@ -1997,7 +2031,7 @@ main > * { animation: rise .55s var(--ease) both; }
   .plaque { padding: 1.6rem 1.5rem 1.4rem; }
 
   .page-head { padding-top: 2.8rem; }
-  .page-title { font-size: clamp(2.2rem, 9vw, 3rem); }
+  .page-title { font-size: clamp(1.9rem, 7.5vw, 2.5rem); }
 
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
   .footer-brand { grid-column: 1 / -1; }
@@ -2074,7 +2108,7 @@ main > * { animation: rise .55s var(--ease) both; }
   main > * { animation: none; }
 
   .page-head { padding: 0 0 1.5rem; }
-  .page-title { font-size: 24pt; margin-top: .5rem; }
+  .page-title { font-size: 20pt; margin-top: .5rem; }
   .page-kicker::before { background: #000; }
 
   .cv-layout,
@@ -2087,7 +2121,7 @@ main > * { animation: rise .55s var(--ease) both; }
     break-inside: avoid;
   }
 
-  .cv-section-title h2 { font-size: 15pt; }
+  .cv-section-title h2 { font-size: 13pt; }
   .cv-section-title .num { color: #000; }
   .prose { font-size: 10.5pt; line-height: 1.55; max-width: none; }
   .prose li::marker { color: #000; }

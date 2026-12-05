@@ -6,16 +6,8 @@
   const lang = html.lang === 'zh-Hant' ? 'zh' : 'en';
   const prefix = lang === 'zh' ? '../' : '';
   const ui = lang === 'zh'
-    ? {
-      email: '電郵', identifier: '標識', atGlance: '一覽', notice: '須知', access: '入口',
-      copy: '複製', copied: '已複製', loadError: '內容載入失敗，請稍後重試。',
-      contents: '目錄', programmes: '項目'
-    }
-    : {
-      email: 'Email', identifier: 'Identifier', atGlance: 'At a glance', notice: 'Note', access: 'Access',
-      copy: 'Copy', copied: 'Copied', loadError: 'The content could not be loaded. Please try again shortly.',
-      contents: 'Contents', programmes: 'Programmes'
-    };
+    ? { email: '電郵', identifier: '標識', copy: '複製', copied: '已複製', loadError: '內容載入失敗，請稍後重試。' }
+    : { email: 'Email', identifier: 'Identifier', copy: 'Copy', copied: 'Copied', loadError: 'The content could not be loaded. Please try again shortly.' };
 
   const esc = (value) => String(value == null ? '' : value)
     .replace(/&/g, '&amp;')
@@ -24,11 +16,7 @@
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
 
-  const localHref = (href) => {
-    if (!href) return '#';
-    if (/^(https?:|mailto:|tel:|#)/i.test(href)) return href;
-    return prefix + href;
-  };
+  const localHref = (href) => href || '#';
 
   const assetSrc = (src) => {
     if (!src) return '';
@@ -126,7 +114,6 @@
     const slots = {
       'home.introKicker': home.introKicker,
       'home.introTitle': home.introTitle,
-      'home.introLead': home.introLead,
       'home.cta': home.cta,
       'home.ctaNote': home.ctaNote
     };
@@ -137,19 +124,26 @@
 
     const preview = document.getElementById('manual-preview');
     if (preview && Array.isArray(home.preview)) {
-      preview.innerHTML = home.preview.map((item) => `
-        <a class="manual-card" href="${esc(localHref(item.href))}">
+      preview.innerHTML = home.preview.map((item) => {
+        const links = Array.isArray(item.links) ? item.links : [];
+        return `
+        <article class="manual-card">
           <span class="manual-card-index">${esc(item.index)}</span>
-          <span class="manual-card-body">
-            <span class="manual-card-title">${esc(item.title[lang])}</span>
-            <span class="manual-card-text">${esc(item.text[lang])}</span>
-            <span class="manual-card-tags">${(item.tags[lang] || []).map((tag) => `<span>${esc(tag)}</span>`).join('')}</span>
-          </span>
-          <span class="manual-card-foot">
-            <span>${esc(item.linkLabel[lang])}</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>
-          </span>
-        </a>`).join('');
+          <div class="manual-card-body">
+            <a class="manual-card-title" href="${esc(localHref(item.href))}">${esc(item.title[lang])}</a>
+            <ul class="manual-card-links">
+              ${links.map((link) => {
+                const external = /^https?:/i.test(link.href);
+                return `<li><a href="${esc(localHref(link.href))}"${external ? ' target="_blank" rel="noopener"' : ''}>
+                  <span class="manual-card-link-label">${esc(link.label[lang])}</span>
+                  <span class="manual-card-link-note">${esc(link.note)}</span>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+                </a></li>`;
+              }).join('')}
+            </ul>
+          </div>
+        </article>`;
+      }).join('');
     }
 
     const register = document.getElementById('manual-register');
@@ -164,15 +158,6 @@
     }
   }
 
-  function linkMarkup(link) {
-    const external = /^https?:/i.test(link.href);
-    return `
-      <a class="manual-link" href="${esc(localHref(link.href))}"${external ? ' target="_blank" rel="noopener"' : ''}>
-        <span>${esc(link.label[lang])}</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-      </a>`;
-  }
-
   function renderIntroduction(data) {
     const body = document.getElementById('manual-body');
     if (!body) return;
@@ -181,19 +166,18 @@
 
     text(document.querySelector('[data-acad="intro.kicker"]'), intro.kicker[lang]);
     text(document.querySelector('[data-acad="intro.title"]'), intro.title[lang]);
-    text(document.querySelector('[data-acad="intro.lede"]'), intro.lede[lang]);
     const metaHost = document.getElementById('manual-meta');
     if (metaHost) {
       metaHost.innerHTML = (intro.meta[lang] || []).map((item) => `<span>${esc(item)}</span>`).join('');
     }
 
-    const index = document.getElementById('manual-index-list');
     const groups = Array.isArray(intro.groups) ? intro.groups : [];
+
+    const index = document.getElementById('manual-index-list');
     if (index) {
       index.innerHTML = groups.map((group) => `
         <li class="manual-index-group">
           <a href="#${esc(group.id)}"><span>${esc(group.index)}</span>${esc(group.title[lang])}</a>
-          <ul>${group.items.map((item) => `<li><a href="#${esc(item.id)}">${esc(item.title[lang])}</a></li>`).join('')}</ul>
         </li>`).join('');
     }
 
@@ -203,54 +187,18 @@
           <span class="manual-group-index">${esc(group.index)}</span>
           <div>
             <h2>${esc(group.title[lang])}</h2>
-            <p>${esc(group.intro[lang])}</p>
           </div>
         </header>
-        <div class="manual-items">
-          ${group.items.map((item, itemIndex) => {
-            const features = (item.features && item.features[lang]) || [];
-            const notice = item.notice && item.notice[lang];
-            const links = Array.isArray(item.links) ? item.links : [];
-            const images = Array.isArray(item.images) ? item.images : [];
-            return `
-              <article class="manual-entry" id="${esc(item.id)}">
-                <header class="manual-entry-head">
-                  <span class="manual-entry-no">${esc(group.index)}.${itemIndex + 1}</span>
-                  <div class="manual-entry-heading">
-                    <h3>${esc(item.title[lang])}</h3>
-                    <p>${esc(item.meta[lang])}</p>
-                  </div>
-                  <span class="manual-entry-kind">${esc(item.kind[lang])}</span>
-                </header>
-                <div class="manual-entry-body">
-                  <div class="manual-prose">${(item.body[lang] || []).map((para) => `<p>${esc(para)}</p>`).join('')}</div>
-                  ${features.length ? `
-                    <div class="manual-specs">
-                      <p class="manual-label">${esc(ui.atGlance)}</p>
-                      <ul>${features.map((feature) => `<li>${esc(feature)}</li>`).join('')}</ul>
-                    </div>` : ''}
-                  ${notice ? `
-                    <aside class="manual-notice">
-                      <span class="manual-label">${esc(ui.notice)}</span>
-                      <p>${esc(notice)}</p>
-                    </aside>` : ''}
-                  ${links.length ? `
-                    <div class="manual-access">
-                      <p class="manual-label">${esc(ui.access)}</p>
-                      <div class="manual-link-row">${links.map(linkMarkup).join('')}</div>
-                    </div>` : ''}
-                  ${images.length ? `
-                    <div class="manual-figures${images.length === 1 ? ' is-single' : ''}">
-                      ${images.map((image) => `
-                        <figure class="manual-figure">
-                          <img src="${esc(assetSrc(image.src))}" alt="${esc(image.caption[lang])}" loading="lazy" decoding="async">
-                          <figcaption>${esc(image.caption[lang])}</figcaption>
-                        </figure>`).join('')}
-                    </div>` : ''}
-                </div>
-              </article>`;
+        <ul class="manual-page-links">
+          ${(group.items || []).map((item) => {
+            const external = /^https?:/i.test(item.href);
+            return `<li><a href="${esc(localHref(item.href))}"${external ? ' target="_blank" rel="noopener"' : ''}>
+              <span class="manual-page-link-name">${esc(item.title[lang])}</span>
+              <span class="manual-page-link-note">${esc(item.note || '')}</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+            </a></li>`;
           }).join('')}
-        </div>
+        </ul>
       </section>`).join('');
 
     setupScrollspy();
@@ -275,7 +223,7 @@
         active = link;
       });
     }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
-    document.querySelectorAll('.manual-entry').forEach((entry) => observer.observe(entry));
+    document.querySelectorAll('.manual-group').forEach((group) => observer.observe(group));
   }
 
   function renderFooterContacts(data) {
