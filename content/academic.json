@@ -282,7 +282,7 @@
             "id": "cv",
             "title": {
               "en": "Curriculum Vitae",
-              "zh": "學術履歷"
+              "zh": "學術簡歷"
             },
             "note": "cv.html",
             "href": "cv.html"
@@ -327,8 +327,8 @@
           {
             "id": "library",
             "title": {
-              "en": "Citable Library",
-              "zh": "Citable Library"
+              "en": "Online Library",
+              "zh": "Online Library"
             },
             "note": "library.wenxuanxu.uk",
             "href": "https://library.wenxuanxu.uk/"
