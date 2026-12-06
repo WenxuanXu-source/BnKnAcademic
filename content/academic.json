@@ -3,26 +3,26 @@
   "updated": "2026-12-06",
   "hero": {
     "kicker": {
-      "en": "Personal Academic Page",
-      "zh": "個人學術主頁"
+      "en": "Academic Page",
+      "zh": "學術頁"
     },
     "name": {
       "en": "Wenxuan Xu",
       "zh": "徐文軒"
     },
     "bio": {
-      "en": "I am an M.A. student in Chinese History at Peking University, specialising in Early China Studies. My research follows political and conceptual transformation in late pre-imperial China, early Chinese historiography, textual criticism, and excavated materials. Alongside this work I build and maintain a family of public digital-humanities instruments for reading, mapping, and teaching the ancient world.",
-      "zh": "我目前就讀於北京大學中國史專業碩士，專業方向為早期中國史。研究涵蓋前帝制時代晚期的政治與觀念轉型、早期中國史學史、史料批判及出土文獻。在論文與閱讀之外，我也設計並維護一組公開的數字人文工具，用於古代世界的閱讀、製圖與教學。"
+      "en": "M.A. student in Chinese History at the Department of History, Peking University, specializing in Early China Studies. My research follows political and conceptual transformation in late pre-imperial China, early Chinese historiography, textual criticism, and excavated materials.",
+      "zh": "北京大學歷史學系中國史專業碩士，研究方向為早期中國史，涵蓋前帝制時代晚期的政治與觀念轉型、早期中國史學史、史料批判及出土文獻研究。"
     },
     "plate": {
       "src": "assets/images/in-sardis-august-2026.jpg",
       "alt": {
-        "en": "Wenxuan Xu in Sardis, August 2026.",
-        "zh": "2026年8月，徐文軒攝於薩迪斯。"
+        "en": "In Sardis, holding a Chinese translation of the *Anabasis* by Xenophon, August 2026.",
+        "zh": "在薩爾迪斯重讀色諾芬《上行記》，2026年8月。"
       },
       "caption": {
         "en": "Sardis · 2026",
-        "zh": "薩迪斯 · 2026"
+        "zh": "薩爾迪斯 · 2026"
       }
     }
   },
@@ -31,8 +31,8 @@
       "id": "pku",
       "kind": "email",
       "label": {
-        "en": "Email",
-        "zh": "電郵"
+        "en": "E-mail",
+        "zh": "電子郵箱"
       },
       "value": "wxxu25@stu.pku.edu.cn",
       "href": "mailto:wxxu25@stu.pku.edu.cn",
@@ -45,8 +45,8 @@
       "id": "gmail",
       "kind": "email",
       "label": {
-        "en": "Email",
-        "zh": "電郵"
+        "en": "E-mail",
+        "zh": "電子郵箱"
       },
       "value": "bunkenjo@gmail.com",
       "href": "mailto:bunkenjo@gmail.com",
@@ -59,14 +59,14 @@
       "id": "proton",
       "kind": "email",
       "label": {
-        "en": "Email",
-        "zh": "電郵"
+        "en": "E-mail",
+        "zh": "電子郵箱"
       },
       "value": "xuwenxuan@protonmail.com",
       "href": "mailto:xuwenxuan@protonmail.com",
       "note": {
-        "en": "Long-form correspondence",
-        "zh": "長信往來"
+        "en": "Personal",
+        "zh": "個人"
       }
     },
     {
@@ -79,8 +79,8 @@
       "value": "0009-0004-0671-2276",
       "href": "https://orcid.org/0009-0004-0671-2276",
       "note": {
-        "en": "Researcher identifier",
-        "zh": "研究者標識"
+        "en": "Researcher ID",
+        "zh": "ID"
       }
     },
     {
@@ -93,8 +93,8 @@
       "value": "WenxuanXu-source",
       "href": "https://github.com/WenxuanXu-source",
       "note": {
-        "en": "Code and releases",
-        "zh": "程式與發佈"
+        "en": "Open-source Programmes",
+        "zh": "源碼"
       }
     }
   ],
@@ -241,16 +241,6 @@
           "en": "102,999 glyphs",
           "zh": "102,999 個字"
         }
-      },
-      {
-        "label": {
-          "en": "Yojigen Poketto",
-          "zh": "Yojigen Poketto"
-        },
-        "value": {
-          "en": "14 tools",
-          "zh": "14 件工具"
-        }
       }
     ],
     "cta": {
@@ -258,8 +248,8 @@
       "zh": "打開相關信息與項目"
     },
     "ctaNote": {
-      "en": "The complete index: every page and programme, with direct links.",
-      "zh": "完整索引：所有頁面與項目，附直接鏈接。"
+      "en": "The complete index: every page and programme.",
+      "zh": "完整索引：所有頁面與項目。"
     }
   },
   "introduction": {
@@ -395,7 +385,7 @@
   },
   "footer": {
     "blurb": {
-      "en": "Academic profile, selected writing, and public digital-humanities programmes.",
+      "en": "Academic profile, selected writings, and public digital-humanities programmes.",
       "zh": "學術檔案、部分文章，以及公開的數字人文項目。"
     }
   }
